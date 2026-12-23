@@ -5,7 +5,7 @@ import { LiquidBackground } from "@/components/liquid-background";
 import { ScrollReveal } from "@/components/scroll-reveal";
 
 export const metadata: Metadata = {
-  title: "LifeMode — AI Personal Productivity & Life OS",
+  title: "AI Personal Productivity & Life OS",
   description:
     "LifeMode is an AI-assisted personal productivity app that brings goals, daily planning, habits, progress tracking and personal growth into one operating system.",
   alternates: { canonical: "/" },
