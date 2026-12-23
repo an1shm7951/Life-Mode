@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const base = "https://lifemode.vercel.app";
-const lastModified = new Date("2026-11-27T00:00:00.000Z");
+const lastModified = new Date();
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
