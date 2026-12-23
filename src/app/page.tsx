@@ -5,14 +5,14 @@ import { LiquidBackground } from "@/components/liquid-background";
 import { ScrollReveal } from "@/components/scroll-reveal";
 
 export const metadata: Metadata = {
-  title: "Your Personal Operating System",
+  title: "LifeMode — AI Personal Productivity & Life OS",
   description:
-    "LifeMode brings goals, daily plans, proof of progress and AI assistance together in one personal operating system.",
+    "LifeMode is an AI-assisted personal productivity app that brings goals, daily planning, habits, progress tracking and personal growth into one operating system.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "LifeMode — Your Personal Operating System",
+    title: "LifeMode — AI Personal Productivity & Life OS",
     description:
-      "Bring your goals, plans, progress and personal growth into one considered space.",
+      "Plan your day, organize goals, track progress and build better routines with one AI-assisted personal operating system.",
     url: "/",
   },
 };
@@ -83,7 +83,7 @@ export default function HomePage() {
           <h1>Your life,<br /><em>one system.</em></h1>
           <p className="lm-hero-copy">Bring your goals, daily plans, progress and personal growth into one calm, intelligent space.</p>
           <div className="lm-hero-actions">
-            <Link href="/signup" className="lm-button lm-button-gold">Create your LifeMode <span>↗</span></Link>
+            <Link href="/signup" className="lm-button lm-button-gold">Begin Today <span>↗</span></Link>
             <InstallButton />
           </div>
           <p className="lm-hero-note">Think clearly. Act intentionally. Keep growing.</p>
